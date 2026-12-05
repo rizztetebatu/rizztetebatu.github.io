@@ -63,7 +63,10 @@ section{padding-block:72px}
 :focus-visible{outline:3px solid var(--lava);outline-offset:3px;border-radius:6px}
 
 /* wordmark */
-.logo{display:inline-flex;flex-direction:column;line-height:.82;text-decoration:none;white-space:nowrap}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
+.logo .wm{display:flex;flex-direction:column;line-height:.82}
+.logo .mark{width:36px;height:36px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--shoot);background:var(--sky)}
+footer .logo .mark{width:64px;height:64px}
 .logo .r{font:800 26px/.82 var(--display);letter-spacing:-.04em}
 .logo .r i{font-style:normal;color:var(--lava)}
 .logo .t{font:700 9.5px/1 var(--body);letter-spacing:.34em;text-transform:uppercase;color:var(--paddy);margin-top:3px}
@@ -175,7 +178,7 @@ footer a{text-decoration:none;font-weight:700;color:var(--ink)}
 
 <header class="bar">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Rizz Tetebatu"><span class="r">rizz<i>.</i></span><span class="t">Tetebatu</span></a>
+    <a class="logo" href="#top" aria-label="Rizz Tetebatu"><img class="mark" src="img/rizztetebatu_1mb.jpg" width="36" height="36" decoding="async" alt=""><span class="wm"><span class="r">rizz<i>.</i></span><span class="t">Tetebatu</span></span></a>
     <label class="langs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg><select id="langSel" aria-label="Language"></select></label>
     <a class="btn small js-wa" href="#" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg><span class="t" data-i18n="bar_cta"></span></a>
   </div>
@@ -276,7 +279,7 @@ footer a{text-decoration:none;font-weight:700;color:var(--ink)}
 
 <footer>
   <div class="wrap">
-    <div><span class="logo"><span class="r">rizz<i>.</i></span><span class="t">Tetebatu</span></span><p style="margin-top:12px" data-i18n="foot_where"></p></div>
+    <div><span class="logo"><img class="mark" src="img/rizztetebatu_1mb.jpg" width="64" height="64" loading="lazy" decoding="async" alt=""><span class="wm"><span class="r">rizz<i>.</i></span><span class="t">Tetebatu</span></span></span><p style="margin-top:12px" data-i18n="foot_where"></p></div>
     <div style="display:grid;gap:6px">
       <a class="js-wa" href="#" target="_blank" rel="noopener">WhatsApp <span id="waNum"></span></a>
       <a id="mailLink" href="#">Email</a>
