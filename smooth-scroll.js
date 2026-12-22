@@ -14,7 +14,8 @@
 
   try {
     var useGsap = !!(window.gsap && window.ScrollTrigger);
-    var lenis = new Lenis({ duration: 1.1, anchors: true, autoRaf: !useGsap });
+    /* offset: stop a bit lower on menu links, so the sticky header does not cover the section title */
+    var lenis = new Lenis({ duration: 1.1, anchors: { offset: -64 }, autoRaf: !useGsap });
     window.lenis = lenis;
     if (useGsap){
       lenis.on("scroll", ScrollTrigger.update);
