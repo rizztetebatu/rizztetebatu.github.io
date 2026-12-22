@@ -61,6 +61,7 @@ h3{font-size:22px;font-weight:800}
 p{margin:0}
 .eyebrow{font:700 13px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--paddy)}
 section{padding-block:72px}
+section[id]{scroll-margin-top:96px}
 :focus-visible{outline:3px solid var(--lava);outline-offset:3px;border-radius:6px}
 
 /* wordmark */
@@ -75,6 +76,9 @@ footer .logo .mark{width:64px;height:64px}
 /* bar */
 .bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar .wrap{display:flex;align-items:center;gap:12px;padding-block:10px}
+.bar nav.wrap{gap:24px;padding-block:0 8px;overflow-x:auto;white-space:nowrap}
+.bar nav a{font:700 14px/1.2 var(--body);text-decoration:none;padding-block:6px}
+.bar nav a:hover{color:var(--paddy)}
 .langs{margin-inline-start:auto;position:relative;display:flex;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:99px}
 .langs svg{position:absolute;inset-inline-start:10px;width:16px;height:16px;color:var(--muted);pointer-events:none}
 .langs select{appearance:none;-webkit-appearance:none;border:0;background:none;color:var(--ink);font:700 13px/1 var(--body);padding:9px 12px;padding-inline-start:32px;border-radius:99px;cursor:pointer;max-width:9.5em}
@@ -183,6 +187,12 @@ footer a{text-decoration:none;font-weight:700;color:var(--ink)}
     <label class="langs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg><select id="langSel" aria-label="Language"></select></label>
     <a class="btn small js-wa" href="#" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg><span class="t" data-i18n="bar_cta"></span></a>
   </div>
+  <nav class="wrap">
+    <a href="#tours" data-i18n="tours_eyebrow"></a>
+    <a href="#about" data-i18n="about_eyebrow"></a>
+    <a href="#reviews" data-i18n="rev_eyebrow"></a>
+    <a href="#faqs">FAQ</a>
+  </nav>
 </header>
 
 <main id="top">
@@ -226,7 +236,7 @@ footer a{text-decoration:none;font-weight:700;color:var(--ink)}
     </div>
   </section>
 
-  <section class="about">
+  <section class="about" id="about">
     <div class="wrap about-grid">
       <div class="photo" id="aboutPhoto" data-i18n="photo_rizz"></div>
       <div class="story">
@@ -260,7 +270,7 @@ footer a{text-decoration:none;font-weight:700;color:var(--ink)}
     </div>
   </section>
 
-  <section class="reviews">
+  <section class="reviews" id="reviews">
     <div class="wrap rev">
       <div><p class="eyebrow" data-i18n="rev_eyebrow"></p><h2 data-i18n="rev_title"></h2><p data-i18n="rev_p"></p></div>
       <div class="ctas">
@@ -270,7 +280,7 @@ footer a{text-decoration:none;font-weight:700;color:var(--ink)}
     </div>
   </section>
 
-  <section>
+  <section id="faqs">
     <div class="wrap">
       <div class="head"><div><p class="eyebrow">FAQ</p><h2 data-i18n="faq_title"></h2></div></div>
       <div id="faq"></div>
